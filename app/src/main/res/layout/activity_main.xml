@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+<!--    our text view-->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Healthy Lifestyle "
+        android:layout_marginTop="10dp"
+        android:textSize="40sp"
+        android:background="@drawable/shape2"
+        android:textColor="#0EB5FD"
+        android:textAlignment="center"
+        android:textStyle="bold" />
+
+
+
+<!--    diet botton-->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Diet"
+        android:textSize="30sp"
+        android:backgroundTint="#00B0FF"
+        android:layout_marginTop="40dp"
+        android:id="@+id/diet"/>
+
+<!--    exercise button-->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Exercise"
+        android:textSize="30sp"
+        android:backgroundTint="#00B0FF"
+        android:layout_marginTop="10dp"
+        android:id="@+id/Exercise"/>
+
+<!--    health tip button-->
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Health tip"
+        android:textSize="30sp"
+        android:backgroundTint="#00B0FF"
+        android:layout_marginTop="10dp"
+        android:id="@+id/Health"/>
+
+<!--    Edit text-->
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter your email"
+        android:padding="20dp"
+        android:layout_marginTop="20dp"
+        android:textColorHint="#1DE9B6"/>
+
+<!--    checkbox-->
+    <CheckBox
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="please subscribe to our newsletter."
+        android:layout_marginTop="10dp"/>
+
+
+</LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

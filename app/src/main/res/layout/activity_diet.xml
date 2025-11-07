@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DietActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Diet Activity"
+            android:background="@drawable/shape1"
+            android:textColor="#D500F9"
+            android:textAlignment="center"
+            android:textSize="30dp"
+            android:textStyle="bold"
+           android:paddingBottom="4dp"
+            android:paddingTop="4dp"/>
+<!--        food1-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/food1"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The image above shows different plates of junk foods.This type of meals are not good for your health since they can cause excess weight gain which may be accompanied by some diseases."
+            android:layout_marginBottom="5dp"/>
+
+<!--        food2-->
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/food2" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The image above displays different types of snacks that are usually taken by kids.This snacks are very harmful to their health mainly bacause they bring tooth cavities and obesity."
+            android:layout_marginBottom="5dp"/>
+
+<!--        food3-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/food3"
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The image is a  perfect illusration of the type of healthy diets we should take.It contains the three food properties that should be present in all meals."
+            android:layout_marginBottom="5dp"/>
+<!--        food4-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/food4"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The image shows different greens such as broccoli which are essential  in production of blood.."
+            android:layout_marginBottom="5dp"/>
+
+<!--        food5-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/food5"
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="  The meals above contains diofferent foods that are rich in proteins.Proteins are needed in the body for repair of worn out body tissues."
+            android:layout_marginBottom="5dp"/>
+
+<!--        food 6-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/food6"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The foods are also examples of foods rich in proteins which includes milk,meat, eggs and beans."
+            android:layout_marginBottom="5dp"/>
+
+<!--        food7-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/food7"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The image shows an image of a cooked fish with some french beans.The fish is a p source of proteins while the french beans is r5ich in vitamins."
+            android:layout_marginBottom="5dp"/>
+
+        <!--        food8-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/food8"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The image shows a dish of combinedb different types of food.The food is still healthy since it contains all the required food types."
+            android:layout_marginBottom="5dp"/>
+
+        <!--        food9-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/food9"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fruits are very essential in your diet.They should always be included in your meals at all times ."
+            android:layout_marginBottom="5dp"/>
+
+
+        <!--        food10-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/food10"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The image shows a healthy breakfast dish.At all times,a breakfast meal should always be a balanced meal for health maintainance."
+            android:layout_marginBottom="5dp"/>
+
+
+
+
+
+
+
+
+
+
+
+    </LinearLayout>
+
+</ScrollView>

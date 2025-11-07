@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HealthActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Health Tips"
+            android:background="@drawable/shape2"
+            android:textAlignment="center"
+            android:textSize="30sp"
+            android:textColor="#1434EB"
+            
+            android:textStyle="italic"
+
+            android:paddingVertical="5dp"/>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="10dp"
+            android:layout_margin="10dp"
+            app:cardBackgroundColor="#00E5FF"
+            android:padding="10dp">
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#1639FD"
+            android:textStyle="italic"
+            android:padding="10dp"
+            android:textSize="20sp"
+            android:text="For a healthy diet we should avoid eating food that has alot of calories. Regular exercises are essential for your health.Exercises helps yoy to burn excess calories and enhance proper blood circulation.You should use the traditional way of cooking food such as smoking and drying to avoid eating food cooked in refined oil."/>
+
+
+
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            android:elevation="10dp"
+            android:layout_margin="10dp"
+            app:cardBackgroundColor="#00E5FF"
+
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#1639FD"
+                android:textStyle="italic"
+                android:textSize="20sp"
+                android:padding="10dp"
+                android:text="Healthy living comes with alot of self responsibilities.One being,you have to always ensure that the meals are good for you according to your health status.If you are overweight and wants to loose weight then you should food that has minimal carbohydates and taking alot of water.Regular exercises are also very essential in weight lose. "/>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            android:elevation="10dp"
+            android:layout_margin="10dp"
+            app:cardBackgroundColor="#00E5FF"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#1639FD"
+                android:textStyle="italic"
+                android:padding="10dp"
+                android:textSize="20sp"
+                android:text="Getting enough sleep is also a helathy tip.This helps in mental clariry and phisical rest.7 to 9 hours are the quality thours that one shouls sleep.Maintain a consistent sleeping schedule and avoid screens atleast 30 minutes before sleeping."/>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            android:elevation="10dp"
+            android:layout_margin="10dp"
+            app:cardBackgroundColor="#00E5FF"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#1639FD"
+                android:textStyle="italic"
+                android:padding="10dp"
+                android:textSize="20sp"
+                android:text="Avoid harmful habits.Don't smoke or use tobacco products,limit or avoid alcohol consumption and as much as possible stay away from recretional drugs and unsafe substances. "/>
+
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            android:elevation="10dp"
+            android:layout_margin="10dp"
+            app:cardBackgroundColor="#00E5FF"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#1639FD"
+                android:textStyle="italic"
+                android:textSize="20sp"
+                android:padding="10dp"
+                android:text="Regular health checkups. For a healthy living,visit your doctor for routine health checkups and screenings.Monitor blood pressure,bloos sugar,and cholestrol levels.  "/>
+        </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Splash">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/background1"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <!-- App Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Healthy lifestyle"
+            android:fontFamily="cursive"
+            android:textAlignment="center"
+            android:textSize="40sp"
+            android:layout_margin="30dp"
+            android:textColor="#E98100F9"
+            android:textStyle="bold" />
+        <!-- Images Container -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp">
+            <!-- Left Image (slides from right) -->
+            <ImageView
+                android:id="@+id/leftimg"
+                android:layout_width="250dp"
+                android:layout_height="310dp"
+                android:layout_marginTop="40dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/image1" />
+            <!-- Right Image (slides from left) -->
+            <ImageView
+                android:id="@+id/rightimg"
+                android:layout_width="250dp"
+                android:layout_height="310dp"
+                android:layout_marginTop="40dp"
+                android:scaleType="fitXY"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/image2" />
+        </RelativeLayout>
+        <!-- Welcome Button -->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Healthy living for a better tomorrow"
+            android:layout_marginTop="40dp"
+            android:layout_marginHorizontal="40dp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed-light"
+            android:textSize="15sp"
+            android:backgroundTint="#00E5FF"
+            android:textColor="#E98100F9" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

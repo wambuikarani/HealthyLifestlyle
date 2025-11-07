@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ExerciseActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ExerciseActivity"
+            android:background="@drawable/shape3"
+            android:textAlignment="center"
+            android:textSize="30sp"
+            android:textColor="#121414"
+            android:textStyle="bold"
+            android:fontFamily="cursive"
+            android:paddingBottom="5dp"
+            android:paddingTop="5dp"/>
+
+
+<!--Exercise 1-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise1"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Push ups type of exercise is a stength training exercise that targeys the chest,shoulders,triceps and core muscles.It helps build upper body strength and endurance."
+            android:layout_marginBottom="5dp"/>
+
+<!--        Exercise2-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise2"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This is an exercise that involves rapid leg movements while maintaining a plank position.It staightens the core and enhances agility"
+            android:layout_marginBottom="5dp"/>
+
+<!--        Exercise3-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise3"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Yoga or meditation is an exercise that focuses on controlled breathing ,stretching and mindfullness.It helps reduce stress and enhances mental clariry."
+            android:layout_marginBottom="5dp"/>
+
+<!--        Exercise4-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise4"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Push ups helps in building upper body strength and improving muscle endurance."
+            android:layout_marginBottom="5dp"/>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise5"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weighted lungs exercise  is a strength and balance exercise that works the   legs and glutes.Holding weight overhead or at the sides icreases reasistance helping the muscles to improve coordination."
+            android:layout_marginBottom="5dp"/>
+
+<!--        Exercise5-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise6"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="  Mountain climbers exercise boostsheartrate,strengthens the core,and enhances agility and overall body fuctioning.."
+            android:layout_marginBottom="5dp"/>
+
+<!--        exercise6-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise11"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weightlifting is  strength training exercise that helps build  and tone muscles,especially in the legs,arms,and back.It also improves enduarance and and overall body power."
+            android:layout_marginBottom="5dp"/>
+
+<!--        Exercise7-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise7"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jogging or walking is a cardiovascular exercise that strengthens the heart,improves the lungs capacity,burns calories, and enhances overall fitnes. It also helps releive stress and boost mood."
+            android:layout_marginBottom="5dp"/>
+
+<!--        Exercise8-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise8"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plank exercise is  targets the abdomen,shoulders,and back.It improves posture,balance,and stability with building enduarance in the core muscles.."
+            android:layout_marginBottom="5dp"/>
+
+<!--        Exercise9-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise9"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jogging is cardiovascular exercise that strengthens the heart and lungs ,burns calories,and imroves overall fitness.Also helps mental wellbeing ."
+            android:layout_marginBottom="5dp"/>
+
+<!--        Exercise10-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/exercise10"
+
+            android:scaleType="centerCrop"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Walking promotes heart helth,improves circulation and supports weight control.Its gentle on the joints and ideal for people of all ages."
+            android:layout_marginBottom="5dp"/>
+    </LinearLayout>
+
+</ScrollView>
